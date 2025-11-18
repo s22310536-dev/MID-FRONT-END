@@ -1,0 +1,91 @@
+{
+  "profile": {
+    "name": "Natalia Tresma Rei Supit",
+    "title": "Mahasiswa Fakultas Ilmu Komputer Universitas Klabat",
+    "about1": "Natalia adalah mahasiswa Fakultas Ilmu Komputer yang memiliki ketertarikan besar pada dunia desain grafis dan kreativitas visual. Ia senang membuat desain yang estetik, selaras, dan komunikatif untuk berbagai kebutuhan digital. Ketertarikannya pada desain membuatnya aktif mengembangkan kemampuan dalam graphic design, editing, dan visual media melalui berbagai kegiatan dan organisasi kampus",
+    "about": "Saya Natalia, mahasiswa Fakultas Ilmu Komputer yang sedang mendalami dunia desain grafis sekaligus pengembangan teknologi. Saya menikmati proses berkreasi dan belajar hal baru—baik dalam desain maupun kegiatan organisasi kampus. Melalui berbagai pengalaman tersebut, saya belajar untuk bertanggung jawab, bekerja dalam tim, dan mengembangkan keterampilan yang mendukung pertumbuhan pribadi dan profesional saya.",
+    "photo": "formal (2).jpg",
+    "contacts": {
+      "email": "nataliasupit7@gmail.com",
+      "github": "https://github.com/",
+      "instagram": "@eiyviorent"
+    }
+  },
+  "experience": [
+    {
+      "role": "Crew BEM Divisi Editor Gema",
+      "company": "BEM UNKLAB 2025",
+      "period": "23 Januari - Sekarang",
+      "desc": "Sebagai Editor di GEMA (media publikasi BEM UNKLAB), bertanggung jawab dalam memastikan kualitas konten tulisan dan visual sebelum dipublikasikan. Melakukan penyuntingan bahasa, tata letak, serta memastikan informasi yang dipublikasikan akurat, jelas, dan sesuai dengan standar organisasi. "
+    },
+    {
+      "role": "Research and Development",
+      "company": "Maleosan.id",
+      "period": "2024 - Sekarang",
+      "desc": "Berperan dalam merancang, menganalisis, dan mengevaluasi program kerja organisasi. Mengumpulkan data, melakukan riset kebutuhan mahasiswa/anggota, serta memberikan rekomendasi pengembangan yang berdampak pada peningkatan kualitas program, inovasi kegiatan, dan efektivitas organisasi."
+    },
+    {
+      "role": "Presentation Footage ISC 2025",
+      "company": "12th Internasional Scholar's conference 2025 ",
+      "period": "7-8 Oktober 2025",
+      "desc": ""
+    },
+    {
+      "role": "Koordinator SEKBIB 9",
+      "company": "SMAN 9 Mando ",
+      "period": "Mei 2022 - April 2023",
+      "desc": "Bertanggung jawab mendokumentasikan seluruh kegiatan yang berkaitan dengan olahraga, kesehatan, dan kebugaran siswa. Mengatur pengambilan foto/video, membuat laporan kegiatan, serta memastikan setiap program Sekbid 9 terdokumentasi dengan baik dan rapi. Berkoordinasi dengan panitia dan anggota OSIS untuk menyiapkan publikasi di media sekolah serta memastikan hasil dokumentasi dapat digunakan untuk arsip maupun laporan pertanggungjawaban organisasi."
+    },
+     {
+      "role": "Staff Content Marketing",
+      "company": "Houseilmu.id ",
+      "period": "2 September 2024",
+      "desc": "Membuat dan mengelola konten kreatif untuk media sosial, website, dan platform digital lainnya. Melakukan riset tren, menyusun konsep konten, serta mengoptimalkan publikasi agar sesuai dengan target audiens. Berkontribusi dalam peningkatan engagement dan visibilitas merek melalui strategi konten yang konsisten dan menarik."
+    },
+    {
+      "role": "Head of Marketing",
+      "company": "houseilmu.id ",
+      "period": "19 Maret 2025 - Sekarang ",
+      "desc": ""
+    }
+  ],
+  "education": [
+    {
+      "degree": "Mahasiswa Sarja Universitas Klabat",
+      "school": "Universitas Klabat",
+      "period": "2023 - 2027"
+    }
+  ],
+  "skill": [
+    {
+      "id": 1,
+      "title": "BEM UNKLAB",
+      "category": "Graphic Design"
+    },
+    {
+      "id": 2,
+      "title": "Maleosan.id",
+      "category": "Research & Analysis"
+    },
+    {
+      "id": 3,
+      "title": "Kordinator SEKBID 9",
+      "category": "Documentation"
+    },
+    {
+      "id": 4,
+      "title": "12th Internasional Scholar's conference 2025 ",
+      "category": "Photography"
+    },
+    {
+      "id": 5,
+      "title": "Staff",
+      "category": "Content Creation"
+    },
+     {
+      "id": 6,
+      "title": "Head of Marketing",
+      "category": "Marketing Lead"
+    }
+  ]
+}

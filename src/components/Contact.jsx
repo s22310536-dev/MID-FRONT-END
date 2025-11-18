@@ -11,7 +11,7 @@ export default function Contact({ contacts }) {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
           {/* Email */}
           <div className="text-center space-y-3 p-6 border border-gray-200 hover:border-teal-500 transition-colors duration-200">
-            <div className="text-3xl mb-2">📧</div>
+            <div className="text-3xl mb-2"></div>
             <h3 className="font-bold text-gray-900 uppercase text-sm tracking-wide">Email</h3>
             <a
               href={`mailto:${contacts.email}`}
@@ -23,7 +23,7 @@ export default function Contact({ contacts }) {
 
           {/* GitHub */}
           <div className="text-center space-y-3 p-6 border border-gray-200 hover:border-teal-500 transition-colors duration-200">
-            <div className="text-3xl mb-2">💻</div>
+            <div className="text-3xl mb-2"></div>
             <h3 className="font-bold text-gray-900 uppercase text-sm tracking-wide">GitHub</h3>
             <a
               href={contacts.github}
@@ -37,7 +37,7 @@ export default function Contact({ contacts }) {
 
           {/* Instagram */}
           <div className="text-center space-y-3 p-6 border border-gray-200 hover:border-teal-500 transition-colors duration-200">
-            <div className="text-3xl mb-2">📱</div>
+            <div className="text-3xl mb-2"></div>
             <h3 className="font-bold text-gray-900 uppercase text-sm tracking-wide">Instagram</h3>
             <span className="text-gray-600 text-sm">
               {contacts.instagram}

@@ -1,8 +1,8 @@
 import React, { useEffect, useState } from "react";
-import Profile from "./component/Header";
-import Resume from "./component/Resume";
-import Portofolio from "./component/Portofolio";
-import Contact from "./component/Contact";
+import Profile from "./Header.jsx";
+import Resume from "./Resume.jsx";
+import Portofolio from "./Portofolio.jsx";
+import Contact from "./Contact.jsx";
 import fallbackData from "../db.json";
 
 export default function App() {
